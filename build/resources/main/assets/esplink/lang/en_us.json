@@ -1,0 +1,14 @@
+{
+  "itemGroup.esplink": "ESP_Link",
+  "block.esplink.esp_controller": "ESP Controller",
+  "item.esplink.remote_controller": "Remote Controller",
+  "entity.esplink.esp_car": "ESP Car",
+
+  "gui.esplink.connect": "Connect",
+  "gui.esplink.connected": "Connected",
+  "gui.esplink.disconnected": "Disconnected",
+
+  "esplink.configuration.title": "ESP_Link Config",
+  "esplink.configuration.section.esplink.common.toml": "ESP_Link Config",
+  "esplink.configuration.section.esplink.common.toml.title": "ESP_Link Config"
+}
