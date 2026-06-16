@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+description = '''
+ESP_Link - Bridge between Minecraft and ESP32 microcontrollers.
+Control real-world ESP32 devices (RC cars, robots) from within Minecraft,
+and sync real sensor data back into the game world.
+'''
+[[mods.dependencies."${mod_id}"]]
+    modId = "neoforge"
+    type = "required"
+    ordering = "NONE"
+    side = "BOTH"
+    versionRange = "${neo_version}"
+
+[[mods.dependencies."${mod_id}"]]
+    modId = "minecraft"
+    type = "required"
+    ordering = "NONE"
+    side = "BOTH"
+    versionRange = "${minecraft_version_range}"

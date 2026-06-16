@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "esplink:block/esp_controller" },
+    "facing=east": { "model": "esplink:block/esp_controller", "y": 90 },
+    "facing=south": { "model": "esplink:block/esp_controller", "y": 180 },
+    "facing=west": { "model": "esplink:block/esp_controller", "y": 270 }
+  }
+}

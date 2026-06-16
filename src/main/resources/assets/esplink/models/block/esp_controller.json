@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "esplink:block/esp_controller_side",
+    "north": "esplink:block/esp_controller_front",
+    "south": "esplink:block/esp_controller_side",
+    "east": "esplink:block/esp_controller_side",
+    "west": "esplink:block/esp_controller_side",
+    "up": "esplink:block/esp_controller_top",
+    "down": "esplink:block/esp_controller_bottom"
+  }
+}

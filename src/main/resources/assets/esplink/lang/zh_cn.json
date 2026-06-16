@@ -1,0 +1,14 @@
+{
+  "itemGroup.esplink": "ESP_Link",
+  "block.esplink.esp_controller": "ESP控制器",
+  "item.esplink.remote_controller": "遥控器",
+  "entity.esplink.esp_car": "ESP小车",
+
+  "gui.esplink.connect": "连接",
+  "gui.esplink.connected": "已连接",
+  "gui.esplink.disconnected": "未连接",
+
+  "esplink.configuration.title": "ESP_Link 配置",
+  "esplink.configuration.section.esplink.common.toml": "ESP_Link 配置",
+  "esplink.configuration.section.esplink.common.toml.title": "ESP_Link 配置"
+}
